@@ -1,0 +1,17 @@
+# Impetus
+
+Corrida, musculação e comunidade em um aplicativo só, para Android.
+
+**[Baixar o Impetus 1.60.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+
+## Como instalar
+
+1. Toque no endereço acima, pelo celular, e espere baixar.
+2. Abra o arquivo. Na primeira vez, o Android pede permissão para instalar aplicativos por esse caminho: permita.
+3. Toque em **Instalar**.
+
+Já usa o Impetus? Instale por cima, sem apagar o antigo: seus treinos continuam no celular.
+
+Baixe somente por esta página. O aplicativo é grátis.
+
+[Privacidade](https://impetus-corrida.web.app/privacidade.html)
