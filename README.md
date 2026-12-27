@@ -2,7 +2,16 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.66.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.66.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+
+## O que mudou na 1.66.1
+
+- Iniciar corrida pelo celular: botão em destaque em cada treino de corrida, mesmo que ele seja de outro dia.
+- Treino da assessoria: cole a mensagem do treinador em Configurações, Treino, e as corridas entram no plano. Saiu o Ajustar esta corrida.
+- Os ritmos agora se ajustam também pelo batimento, com a subida e o calor na conta, para o treino não ficar leve nem pesado demais.
+- O rodízio da musculação (A, B, C) continua do último treino feito.
+- Dá para excluir treinos que não foram feitos.
+- Como o plano é montado ganhou novos estudos.
 
 ## Como instalar
 
