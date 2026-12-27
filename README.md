@@ -2,16 +2,13 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.67.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.68.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.67.0
+## O que mudou na 1.68.0
 
-- As opções que você escolhe agora ficam no verde do Impetus, fáceis de ver.
-- Clima do treino: a lista abre na hora que você marcou, e uma estrela mostra a melhor.
-- A dica de como mudar o treino de dia fica no topo da semana.
-- Configurações com ícones em destaque, e Privacidade para todos.
-- Tela nova: Seus dados e a LGPD, com quem vê o quê e os seus direitos.
-- Mensagens mais claras quando falta o relógio, a internet ou um plano.
+- Clima do treino mais curto: o principal à vista, e o resto em Ver mais.
+- Busca nas Configurações: digite tênis, pace ou notificação e vá direto.
+- Busca em Como o plano é montado, por assunto ou por estudo.
 
 ## Como instalar
 
