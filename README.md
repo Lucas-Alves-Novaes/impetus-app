@@ -2,14 +2,15 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.69.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.70.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.69.0
+## O que mudou na 1.70.0
 
-- Voz que guia o treino gravado no celular: avisa quando acelerar, diminuir e descansar.
-- Bip de alarme no fim do descanso da musculação.
-- Cortar o começo ou o fim de uma corrida gravada no celular, com ritmo e recordes refeitos.
-- Como anotar o peso de cada exercício: halter, barra ou aparelho.
+- Cronômetro na prancha: conta o tempo, toca o bip e anota a série.
+- Meta na corrida livre: escolha a distância ou o tempo, e a voz avisa a metade, perto do fim e quando completar.
+- A tela bloqueada mostra a parte do treino e quanto falta dela.
+- Botão para ouvir a voz antes de sair e acertar o volume.
+- Bip na troca de movimento da mobilidade.
 
 ## Como instalar
 
