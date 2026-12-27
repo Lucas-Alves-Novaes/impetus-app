@@ -2,7 +2,7 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.65.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.66.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
 ## Como instalar
 
