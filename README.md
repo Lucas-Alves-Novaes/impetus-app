@@ -2,22 +2,20 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.74.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.75.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.74.0
+## O que mudou na 1.75.0
 
-- Foto durante a corrida: a tela de gravação ganhou um botão de câmera, e a foto fica no ponto do mapa em que você estava.
-- Meta batida: quando a turma completa um desafio de todos juntos, cada participante recebe um aviso.
-- Mapa das corridas com as fotos no lugar em que foram tiradas. A imagem para postar continua sem elas.
-- A arte de Minhas provas mostra o desenho do percurso junto com o tempo.
-- Desafio apagado por quem criou: o nome de quem participava agora também é apagado.
-- Plano novo ou objetivo trocado no meio do caminho: o app já sugere os números pelas suas corridas das últimas 4 semanas.
-- Correr e caminhar no longão e na prova, se você quiser: a cada 4 ou 9 minutos, com aviso no relógio e na voz do celular.
-- Ritmo sem a subida e o calor: a atividade mostra a quanto o seu esforço equivale no plano e no fresco.
-- As fotos da corrida aparecem no mapa, no ponto em que foram tiradas. No post, o começo e o fim do percurso continuam escondidos.
-- Foi uma prova? O app pergunta quando a corrida parece uma, e ela entra em Minhas provas já preenchida.
-- Desafio de todos juntos: cada pessoa soma para uma meta só.
-- Mais privacidade: o lugar que a câmera escreve na foto não vai mais junto com a imagem.
+- Editar post: abra a corrida, toque nos três pontinhos e monte o post com foto, gráfico, vídeo e mapa. Cada um vira uma página, na ordem que você quiser, e as curtidas continuam. Se apagou o post sem querer, dá para postar de novo no mesmo lugar.
+- A análise da corrida ganhou abas: Resumo, Gráficos, Por km e Detalhes. Com relógio que manda esses dados, aparecem também cadência, tamanho do passo e potência.
+- Telas mais limpas: editar, excluir e configurar ficam sempre nos três pontinhos, no alto.
+- Na aba Plano, a semana fica parada no alto: dá para trocar de semana sem rolar de volta.
+- Editar a foto ficou mais simples: as figurinhas e os modelos abrem numa janela, sem arrastar para o lado.
+- No editor, a foto entra inteira, sem cortar, e os números, o percurso e as figurinhas começam menores. Você aumenta o que quiser.
+- O post e a atividade mostram de que relógio a corrida veio, como "Carregado via Amazfit".
+- Gravou a mesma corrida no relógio e no celular? Ficam as duas, cada uma com o seu post, e os km das duas contam.
+- Os avisos agora são procurados também com o celular bloqueado e o app fechado. Se o seu celular segurar os avisos, Configurações, Avisos e widget mostra como liberar a bateria.
+- A voz da corrida ficou mais firme com a tela apagada: ela fala mesmo quando o Android não deixa abaixar a música, e uma fala que falha não cala as seguintes.
 
 ## Como instalar
 
