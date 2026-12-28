@@ -2,17 +2,15 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.78.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.78.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.78.0
+## O que mudou na 1.78.1
 
-- Grave outros esportes com o GPS do celular: pedalada, trilha, caminhada, patins, caiaque e mais.
-- Natação sem relógio: diga o tamanho da piscina e as voltas, e o app calcula metros e calorias.
-- Corrida e musculação agora têm planos separados: crie, mude ou exclua um sem mexer no outro.
-- Configurações por esporte, e a análise de todos eles em abas, com pergunta de como foi.
-- Desafios de pedal, natação e minutos de qualquer atividade. O resumo da semana e do mês conta todos os esportes.
-- O app avisa quando outro esporte cansou as pernas antes do treino forte, quando você partiu rápido demais e se o coração bate menos no mesmo ritmo.
-- Musculação: depois de três treinos sem fechar as repetições, a carga baixa 10%.
+- Conquistas: a tela ficou mais leve, e as datas comemorativas mostram só as que você ganhou.
+- Cada data comemorativa ganha vira figurinha para usar nos seus posts.
+- Figuras novas das datas comemorativas para bicicleta, natação, yoga e pilates.
+- Quando suas zonas de batimento mudam, o aviso mostra as cinco zonas, antes e agora.
+- Plano de corrida: a data de começar o treino fica junto da data da prova.
 
 ## Como instalar
 
