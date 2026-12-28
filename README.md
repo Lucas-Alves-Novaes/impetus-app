@@ -2,15 +2,13 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.78.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.78.2](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.78.1
+## O que mudou na 1.78.2
 
-- Conquistas: a tela ficou mais leve, e as datas comemorativas mostram só as que você ganhou.
-- Cada data comemorativa ganha vira figurinha para usar nos seus posts.
-- Figuras novas das datas comemorativas para bicicleta, natação, yoga e pilates.
-- Quando suas zonas de batimento mudam, o aviso mostra as cinco zonas, antes e agora.
-- Plano de corrida: a data de começar o treino fica junto da data da prova.
+- Datas comemorativas: as figuras que você ganha ficam só nas Conquistas, fora das figurinhas do editor.
+- Tiradentes: figuras novas, sobre o herói da Inconfidência Mineira.
+- Musculação: figuras refeitas em 19 datas comemorativas, cada uma com um exercício diferente.
 
 ## Como instalar
 
