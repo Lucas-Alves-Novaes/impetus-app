@@ -2,15 +2,14 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.75.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.76.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.75.1
+## O que mudou na 1.76.0
 
-- No post, o vídeo do percurso começa sozinho quando você rola até ele, sem parar a sua música. Antes de tocar, aparece o desenho do percurso.
-- Tocar num aviso do celular abre o que ele conta: o post, a pessoa ou a análise do treino que chegou.
-- "Morning Corrida" agora é "Corrida da manhã". E nos três pontinhos da atividade dá para mudar o nome dela.
-- Em Editar post, mude também quem vê: toda a comunidade, só seguidores ou só você.
-- Ao gravar a corrida pelo celular, o app avisa se a economia de bateria pode parar a gravação, e leva você até onde liberar.
+- Musculação: toque em Iniciar treino e o app conta o tempo e estima as calorias. Se você grava também no relógio, os dois viram um treino só, com o batimento. O post sai sozinho, como nas corridas, se você deixou ligado.
+- A carga aumenta sozinha: o app olha a última vez e já deixa prontas as repetições e o peso de hoje. A regra está em Como o plano é montado.
+- Tocar num post abre os dados do treino: gráfico do batimento, ritmo por km e altimetria. Para esconder o batimento ou o ritmo, vá em Privacidade, O que aparece nos posts.
+- Tire da tela do treino o que você não usa, como aquecimento, dicas e previsão do tempo: três pontinhos, O que aparece no treino. A corrida na esteira também foi para lá.
 
 ## Como instalar
 
