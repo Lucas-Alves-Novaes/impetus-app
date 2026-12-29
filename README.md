@@ -2,15 +2,15 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.82.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.83.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.82.1
+## O que mudou na 1.83.0
 
-- Pedalada que chegou como corrida e você corrigiu não conta mais nos 5 km, no fôlego nem nos ritmos do plano.
-- Celular sem espaço ao salvar uma gravação: o app avisa, e ela continua guardada para salvar depois.
-- Excluir a conta também limpa as fotos e os lembretes que ficavam neste celular.
-- O mapa não fica mais com um pedaço faltando quando o app fecha no meio.
-- Revisão geral do código, com mais segurança na comunidade.
+- Risco de raio: o app não sugere mais hora com tempestade e avisa se a hora que você marcou tem risco, no treino e no aviso da manhã.
+- Qualidade do ar: aviso em dia de ar ruim, com o que fazer. Toque na seta para abrir.
+- O post mostra a hora em que a atividade começou e, em cima do mapa, o clima daquele momento: temperatura, umidade e vento.
+- Para não mostrar o clima ou a hora aos outros: Configurações, O que aparece nos posts.
+- A análise da atividade também mostra o vento.
 
 ## Como instalar
 
