@@ -2,13 +2,16 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.78.2](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.79.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.78.2
+## O que mudou na 1.79.0
 
-- Datas comemorativas: as figuras que você ganha ficam só nas Conquistas, fora das figurinhas do editor.
-- Tiradentes: figuras novas, sobre o herói da Inconfidência Mineira.
-- Musculação: figuras refeitas em 19 datas comemorativas, cada uma com um exercício diferente.
+- Conquistas de bicicleta, natação, yoga e pilates: os primeiros 20, 50 e 100 km de pedal, 1 km de natação, 10 aulas e outras.
+- Meta do ano por esporte: corrida, bicicleta, natação ou dias de treino.
+- Evolução: o gráfico das semanas mostra o esporte que você pratica.
+- Mapa dos percursos: agora também com pedaladas e caminhadas, cada esporte no seu mapa.
+- Mesmo percurso: a comparação com as outras vezes vale também para bicicleta e caminhada.
+- Dia Mundial do Casamento: nova data comemorativa, com uma figura para cada esporte.
 
 ## Como instalar
 
