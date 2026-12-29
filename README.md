@@ -2,17 +2,15 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.82.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.82.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.82.0
+## O que mudou na 1.82.1
 
-- Desafio: botão Convidar, que chama quem segue você, com aviso no sino, ou manda o convite pelo WhatsApp.
-- Quando o desafio acaba, todos recebem o resultado, com o pódio. Os terminados ficam numa lista na aba Desafios.
-- Quem criou o desafio pode mudar o nome, a meta e as datas, e recebe um aviso quando alguém entra.
-- Com o relógio conectado, desafio e ranking somam até com o app fechado.
-- A busca de pessoas também acha pelo sobrenome.
-- Treino combinado: quem disse que vai é lembrado uma hora antes e, se for cedo, também na véspera.
-- Os avisos do sino com mais de 90 dias saem sozinhos.
+- Pedalada que chegou como corrida e você corrigiu não conta mais nos 5 km, no fôlego nem nos ritmos do plano.
+- Celular sem espaço ao salvar uma gravação: o app avisa, e ela continua guardada para salvar depois.
+- Excluir a conta também limpa as fotos e os lembretes que ficavam neste celular.
+- O mapa não fica mais com um pedaço faltando quando o app fecha no meio.
+- Revisão geral do código, com mais segurança na comunidade.
 
 ## Como instalar
 
