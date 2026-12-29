@@ -2,18 +2,17 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.81.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.82.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.81.0
+## O que mudou na 1.82.0
 
-- Para seguir alguém, agora você envia um pedido, e a pessoa aceita ou recusa. Quem já segue você continua.
-- Ranking: sua colocação aparece sempre no alto, com quanto falta para passar quem está na frente.
-- Ranking só com quem você segue, ranking dentro de cada grupo e o ano passado.
-- Quem termina o mês ou o ano em 1º lugar ganha um selo no perfil.
-- Ranking mais justo: mostra quem anotou metade ou mais à mão e não conta velocidade impossível.
-- Melhores tempos em 20 e 40 km de bicicleta e em 400 e 1.500 m de natação.
-- Bicicleta e natação: seu batimento na mesma velocidade, mês a mês, em Evolução, Outras modalidades.
-- Os dias fixos da Agenda esportiva entram no aviso da manhã, no lembrete e no resumo da semana.
+- Desafio: botão Convidar, que chama quem segue você, com aviso no sino, ou manda o convite pelo WhatsApp.
+- Quando o desafio acaba, todos recebem o resultado, com o pódio. Os terminados ficam numa lista na aba Desafios.
+- Quem criou o desafio pode mudar o nome, a meta e as datas, e recebe um aviso quando alguém entra.
+- Com o relógio conectado, desafio e ranking somam até com o app fechado.
+- A busca de pessoas também acha pelo sobrenome.
+- Treino combinado: quem disse que vai é lembrado uma hora antes e, se for cedo, também na véspera.
+- Os avisos do sino com mais de 90 dias saem sozinhos.
 
 ## Como instalar
 
