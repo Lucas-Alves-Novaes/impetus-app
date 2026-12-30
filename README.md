@@ -2,14 +2,12 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.84.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.84.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.84.0
+## O que mudou na 1.84.1
 
-- Yoga guiado em Meus treinamentos: escolha o que busca, o tempo de 10 a 60 minutos e os dias. A aula mostra o desenho, fala cada postura e conta o tempo.
-- São 30 posturas, com uma opção mais fácil em cada uma. A aula muda um pouco a cada vez e, no fim, entra nas suas atividades.
-- Em Como seu treino é montado, a parte do Yoga, com os estudos.
-- No tema claro, o desenho dos exercícios ficou mais fácil de ver.
+- Yoga guiado: nas posturas de um lado só, a voz e a tela dizem qual perna vai à frente e quando trocar.
+- No Yoga, a voz pede para trocar de postura e de lado, no lugar do bipe.
 
 ## Como instalar
 
