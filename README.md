@@ -2,12 +2,14 @@
 
 Corrida, musculação e comunidade em um aplicativo só, para Android.
 
-**[Baixar o Impetus 1.83.1](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
+**[Baixar o Impetus 1.84.0](https://github.com/Lucas-Alves-Novaes/impetus-app/raw/main/impetus.apk)**
 
-## O que mudou na 1.83.1
+## O que mudou na 1.84.0
 
-- Corrida em casal na comunidade: cada um vê o próprio nome e os próprios números na frente, e o par ao lado.
-- O clima aparece na sua corrida recente mesmo quando o post foi publicado sem ele.
+- Yoga guiado em Meus treinamentos: escolha o que busca, o tempo de 10 a 60 minutos e os dias. A aula mostra o desenho, fala cada postura e conta o tempo.
+- São 30 posturas, com uma opção mais fácil em cada uma. A aula muda um pouco a cada vez e, no fim, entra nas suas atividades.
+- Em Como seu treino é montado, a parte do Yoga, com os estudos.
+- No tema claro, o desenho dos exercícios ficou mais fácil de ver.
 
 ## Como instalar
 
